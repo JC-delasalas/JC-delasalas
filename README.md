@@ -18,7 +18,7 @@ My work sits at the intersection of:
 
 ## 🚀 Latest Featured Work
 
-### 🌐 [jcdelasalas.org](https://www.jcdelasalas.org/)  
+### 🌐 [jcdelasalas.com](https://www.jcdelasalas.com/)  
 **Personal Brand, Portfolio, and Professional Authority Hub**
 
 My main digital home as a data analytics leader, AI product developer, educator, and founder. This website brings together my professional experience, selected products, speaking engagements, teaching background, and startup work into one polished platform.
@@ -297,7 +297,7 @@ That is why I build with three principles:
 
 ## 📫 Connect With Me
 
-- 🌐 Portfolio: [jcdelasalas.org](https://www.jcdelasalas.org/)
+- 🌐 Portfolio: [jcdelasalas.com](https://www.jcdelasalas.com/)
 - 🏢 AHA Innovations: [aha-innovations.com](https://www.aha-innovations.com/)
 - 🏢 Millennial Business Innovations: [millennialbusinessinnovations.com](https://www.millennialbusinessinnovations.com/)
 - 💼 LinkedIn: [John Cedrick de las Alas](https://www.linkedin.com/in/john-cedrick-de-las-alas)
